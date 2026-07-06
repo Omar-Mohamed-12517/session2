@@ -1,0 +1,33 @@
+{
+  "DisplayName": "Main",
+  "Tooltip": null,
+  "HelpLink": null,
+  "Color": null,
+  "OriginalIconFileName": null,
+  "Arguments": [
+    {
+      "Name": "in_OutputFolderPaths",
+      "DisplayName": "in_OutputFolderPaths",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "E:\\raya\\output",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    },
+    {
+      "Name": "in_InputFolderPaths",
+      "DisplayName": "in_InputFolderPaths",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "E:\\raya\\input",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    }
+  ]
+}

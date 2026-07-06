@@ -1,0 +1,26 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "de137718-9aca-4258-91af-1b7e93e2bce5",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "in_OutputFolderPaths": {
+            "type": "string",
+            "x-default-expression": "\"E:\\raya\\output\"",
+            "default": "E:\\raya\\output"
+          },
+          "in_InputFolderPaths": {
+            "type": "string",
+            "x-default-expression": "\"E:\\raya\\input\"",
+            "default": "E:\\raya\\input"
+          }
+        },
+        "required": []
+      }
+    }
+  ]
+}
